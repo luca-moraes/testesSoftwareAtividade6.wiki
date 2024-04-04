@@ -1,4 +1,4 @@
-Welcome to the Ticket Machine wiki!
+Welcome to the Ticket Machine Wiki!
 
 Estaremos resolvendo as incompetências da CPTM.
 
