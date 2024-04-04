@@ -1,4 +1,4 @@
-# Welcome to the Ticket Machine Wiki!
+> # Welcome to the Ticket Machine Wiki!
 
 ### TICKET MACHINE - ATIVIDADE DE INSPEÇÃO
 
