@@ -11,7 +11,7 @@ Ator | Descrição
 Cliente | Usuário da máquina de vender bilhetes.
 
 # 1.2 - Diagrama dos Casos de Uso 
-![image]()
+![image](https://github.com/luca-moraes/testesSoftwareAtividade6/blob/master/documentos/imagens/usecases.png?raw=true)
 
 
 # 1.3 - Especificação dos Casos de Uso  
@@ -188,4 +188,4 @@ Pontos de Extensão | N/D
 
 # 1.4 Protótipos
 # 1.4.1 Tela principal
-![image]()
+![image](https://github.com/luca-moraes/testesSoftwareAtividade6/blob/master/documentos/imagens/tela1.png?raw=true)
