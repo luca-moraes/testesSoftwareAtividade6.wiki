@@ -1,6 +1,6 @@
 ## **Documentação Wiki**
 
-* [Home](https://github.com/luca-moraes/testesSoftwareAtividade6/wiki/Home-Ticket-Machine)
+* [Home Ticket Machine](https://github.com/luca-moraes/testesSoftwareAtividade6/wiki/Home-Ticket-Machine)
 
 ##  **Inspeção**
 
