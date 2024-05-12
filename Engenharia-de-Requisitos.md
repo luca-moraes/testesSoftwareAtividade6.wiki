@@ -51,15 +51,15 @@ Pontos de Extensão | N/D
     </tr>
     <tr>
         <td></td>
-        <td>4. O Sistema adiciona o valor ao saldo disponível.</td>
+        <td>4. O Sistema informa que a nota de papel-moeda foi aceita.</td>
     </tr>
     <tr>
         <td></td>
-        <td>5. O Sistema informa que a nota de   papelmoeda foi aceita.</td>
+        <td>5. O Sistema adiciona o valor ao saldo disponível.</td>
     </tr>
     <tr>
         <td></td>
-        <td>6. O sistema informa o saldo   atual. Caso de Uso é encerrado.</td>
+        <td>6. O sistema informa o saldo atual. Caso de Uso é encerrado.</td>
     </tr>
 </table>
 
