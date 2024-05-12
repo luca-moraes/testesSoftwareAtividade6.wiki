@@ -21,7 +21,7 @@ Identificador | CSU01
 -- | --
 Nome | Inserir dinheiro
 Atores | Cliente
-Sumário | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que essa quantia sempre é representada por uma única nota de papel-moeda.
+Sumário | Uma quantia de dinheiro é inserida na máquina. É importante ressaltar que a máquina deve aceitar mais de uma nota papel-moeda, fazendo com que a ação seja repetida quantas vezes for necessário para atingir o valor desejado pelo usuário para comprar suas passagens.
 Complexidade | Médio
 Regras de Negócio | N/D
 Pré-condições | N/D
