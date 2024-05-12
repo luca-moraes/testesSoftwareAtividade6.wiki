@@ -185,6 +185,24 @@ Pontos de Extensão | N/D
     </tr>
 </table>
 
+<table>
+    <tr>
+        <th colspan="2"><b>Fluxo de Exceção 1: O saldo é insuficiente para emissão do bilhete.</b></th>
+    </tr>
+    <tr>
+        <td><b>Ações do Ator</b></td>
+        <td><b>Ações do Sistema</b></td>
+    </tr>
+    <tr>
+        <td>1. O Cliente solicita devolução do saldo restante como troco.</td>
+        <td></td>
+    </tr>
+    <tr>
+         <td></td>
+         <td>2. O Sistema fala que não tem saldo suficiente para solicitação de troco.</td>
+    </tr>
+</table>
+
 
 # 1.4 Protótipos
 # 1.4.1 Tela principal
