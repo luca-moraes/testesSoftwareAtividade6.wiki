@@ -59,7 +59,7 @@ Pontos de Extensão | N/D
     </tr>
     <tr>
         <td></td>
-        <td>6. O sistema informa o saldo atual. Caso de Uso é encerrado.</td>
+        <td>6. O sistema informa o saldo atual do cliente que está fazendo uso da máquina. Caso de Uso é encerrado.</td>
     </tr>
 </table>
 
