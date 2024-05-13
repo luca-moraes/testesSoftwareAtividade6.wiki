@@ -118,11 +118,15 @@ Pontos de Extensão | N/D
     </tr>
     <tr>
         <td></td>
-        <td>2. O Sistema verifica o saldo e emite o bilhete.</td>
+        <td>2. O Sistema verifica se o saldo é suficiente para a emissão do bilhete.</td>
     </tr>
     <tr>
         <td></td>
-        <td>3. O sistema informa o saldo   atual. Caso de Uso é encerrado.</td>
+        <td>3. O Sistema debita o valor do bilhete do saldo disponível com as notas que o cliente inseriu na máquina.</td>
+    </tr>
+    <tr>
+        <td></td>
+        <td>4. O sistema informa o novo saldo atual. Caso de Uso é encerrado.</td>
     </tr>
 </table>
 
