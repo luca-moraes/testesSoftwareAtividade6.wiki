@@ -2,7 +2,7 @@
 
 # 1 - Engenharia de Requisitos 
 
-As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação. 
+As estações de trem frequentemente fornecem máquinas de vender bilhetes que imprimem um bilhete quando um cliente insere a quantia correta para pagar a passagem. As máquinas mantêm uma soma total da quantidade de dinheiro que coletou durante toda sua operação. Ademais, a máquina possui um saldo do valor de dinheiro inserido por um cliente específico, as operações de compra de bilhetes debitarão do saldo da interação desse cliente, esse saldo é zerado quando o cliente retira o seu troco. O valor da operação é somado a quantia total de dinheiro coletado ao longo de suas várias operações.
 
 # 1.1 - Catálogo dos Atores 
 
